@@ -1,0 +1,9 @@
+.env
+.env.*
+wp-config.php
+*.sql
+*.zip
+*.log
+*.bak
+node_modules/
+__pycache__/
